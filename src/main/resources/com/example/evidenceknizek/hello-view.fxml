@@ -16,12 +16,12 @@
    <top>
       <MenuBar prefHeight="9.0" prefWidth="600.0" BorderPane.alignment="CENTER">
         <menus>
-          <Menu mnemonicParsing="false" text="File">
+          <Menu mnemonicParsing="false" text="Soubor">
             <items>
               <MenuItem mnemonicParsing="false" text="Close" />
             </items>
           </Menu>
-          <Menu mnemonicParsing="false" text="Edit">
+          <Menu mnemonicParsing="false" text="Nápověda">
             <items>
               <MenuItem mnemonicParsing="false" text="Delete" />
             </items>
@@ -36,40 +36,40 @@
             <HBox prefHeight="34.0" prefWidth="600.0">
                <children>
                   <Label text="Název hry:" />
-                  <TextField />
+                  <TextField fx:id="tfNazev" />
                </children>
             </HBox>
             <HBox prefHeight="38.0" prefWidth="600.0">
                <children>
                   <Label text="Autor:" />
-                  <TextField />
+                  <TextField fx:id="tfAutor" />
                </children>
             </HBox>
             <HBox prefHeight="38.0" prefWidth="600.0">
                <children>
                   <Label text="Rok vydání:" />
-                  <TextField />
+                  <TextField fx:id="tfRok" />
                </children>
             </HBox>
             <HBox prefHeight="38.0" prefWidth="600.0">
                <children>
                   <Label text="Poznámka:" />
-                  <TextArea prefHeight="200.0" prefWidth="200.0" />
+                  <TextArea fx:id="taPoznamka" prefHeight="200.0" prefWidth="200.0" />
                </children>
             </HBox>
             <HBox prefHeight="100.0" prefWidth="200.0">
                <children>
-                  <Label alignment="BOTTOM_LEFT" prefHeight="115.0" prefWidth="66.0" text="X" />
+                  <Label fx:id="lblStav" alignment="BOTTOM_LEFT" prefHeight="115.0" prefWidth="66.0" text="X" />
                   <VBox prefHeight="100.0" prefWidth="406.0">
                      <children>
                         <HBox prefHeight="0.0" prefWidth="406.0">
                            <children>
-                              <Button mnemonicParsing="false" text="Button" />
-                              <Button mnemonicParsing="false" text="Button" />
-                              <Button mnemonicParsing="false" text="Button" />
+                              <Button mnemonicParsing="false" onAction="#onUlozitClick" text="Uložit" />
+                              <Button mnemonicParsing="false" onAction="#onVymazatClick" text="Vymazat" />
+                              <Button mnemonicParsing="false" onAction="#onKonecClick" text="Konec" />
                            </children>
                         </HBox>
-                        <Label alignment="BOTTOM_RIGHT" prefHeight="63.0" prefWidth="414.0" text="Uloženo knih: 0" />
+                        <Label fx:id="lblPocet" alignment="BOTTOM_RIGHT" prefHeight="63.0" prefWidth="414.0" text="Uloženo knih: 0" />
                      </children>
                   </VBox>
                </children>
